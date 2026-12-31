@@ -36,7 +36,7 @@ bank-marketing-eda-profiling/
 ```
 
 ## Data Availability
-The raw dataset (`bank-full.xlsx` / `bank-full.csv`) is **not committed** to this repository. Download the original public dataset directly from the [UCI Machine Learning Repository — Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) (Moro, Rita, & Cortez, 2014; DOI: `10.24432/C5K306`).
+The raw dataset (`bank-full.xlsx`) is **not committed** to this repository. Download the original public dataset directly from the [UCI Machine Learning Repository — Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) (Moro, Rita, & Cortez, 2014; DOI: `10.24432/C5K306`).
 
 ## Author
 
