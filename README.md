@@ -39,4 +39,7 @@ bank-marketing-eda-profiling/
 The raw dataset (`bank-full.xlsx` / `bank-full.csv`) is **not committed** to this repository. Download the original public dataset directly from the [UCI Machine Learning Repository — Bank Marketing](https://archive.ics.uci.edu/dataset/222/bank+marketing) (Moro, Rita, & Cortez, 2014; DOI: `10.24432/C5K306`).
 
 ## Author
-- **Evriza Ramadhan Maulana** — B.Sc. Statistics, Institut Teknologi Sepuluh Nopember (ITS)
+
+**Evriza Ramadhan Maulana**  
+Statistics Undergraduate, Institut Teknologi Sepuluh Nopember (ITS)  
+[GitHub](https://github.com/Adhonevriza) · [LinkedIn](https://www.linkedin.com/in/evriza-ramadhan-maulana)
